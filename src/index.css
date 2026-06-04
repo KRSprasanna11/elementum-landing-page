@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-elementumDark: #0f0f0f;
+  --color-pastelPink: #fecdd3;
+  --color-pastelMint: #d1fae5;
+  --color-brandMintBg: #e6f4ea;
+}

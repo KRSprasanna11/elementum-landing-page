@@ -1,0 +1,37 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:30px 80px;
+}
+
+nav ul{
+  display:flex;
+  gap:40px;
+
+  list-style:none;
+}
+
+nav ul li{
+  cursor:pointer;
+}
+
+nav h2{
+  font-weight:500;
+}
+
+nav div{
+  font-size:30px;
+}
